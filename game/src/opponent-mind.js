@@ -48,9 +48,9 @@ return "Mira eyes " + laneName + " with " + describeCard(plan.card);
 }
 export function counterHintForPlan(plan) {
 if (!plan) return "";
-if (plan.clashed) return "Counter: move the fight elsewhere, or clash her first.";
-if (plan.bonded) return "Counter: clash her bonded suit before it doubles.";
-return "Counter: outbid that banner, bond there, or concede it and take two others.";
+if (plan.clashed) return "Counter: clash her first, or concede that card and take the other two banners.";
+if (plan.bonded) return "Counter: clash her bonded suit before it doubles, or outbid the doubled total.";
+return "Counter: outbid that banner, bond there for double, or concede it and break her line elsewhere.";
 }
 export function rivalTauntForSkirmish(skirmishNumber, rivalLife, playerLife) {
 if (rivalLife <= 4) return "Mira: “My banners still stand. Come and take them.”";

@@ -77,11 +77,11 @@ const center = laneCenter(laneIndex, side);
 if (result.clashed) {
 sounds.clash();
 shakeLane(laneIndex);
-showToast("CLASH! " + describeCard(card) + " shatters " + describeCard(result.shattered), true);
+showToast("CLASH in " + LANE_NAMES[laneIndex] + "! " + describeCard(card) + " shatters " + describeCard(result.shattered), true);
 burstSparks(center.x, center.y, ["#ff5a3c", "#22c7e8", "#fff6df"], 26);
 } else if (result.bonded) {
 sounds.bond();
-showToast("BOND ×2 — " + describeCard(card) + " counts double!");
+showToast("BOND ×2 in " + LANE_NAMES[laneIndex] + " — " + describeCard(card) + " counts double!");
 burstSparks(center.x, center.y, ["#f2c14e", "#ffe29a", "#ffffff"], 30);
 } else if (side === "player") {
 sounds.play();
@@ -228,8 +228,14 @@ const planned = state.rivalPlan.card;
 state.selectedUid = state.playerHand[0].uid;
 render();
 setTimeout(() => {
-showToast("✦ BOND ×2 ✦", false, 60000);
+showToast("✦ BOND ×2 · EMBER ✦", false, 60000);
 const center = laneCenter(0, "player");
+const toast = document.getElementById("toast");
+toast.style.left = center.x + "px";
+toast.style.top = (center.y - 252) + "px";
+toast.style.fontSize = "28px";
+toast.style.transition = "none";
+toast.style.opacity = "1";
 burstSparks(center.x, center.y, ["#f2c14e", "#ffe29a", "#ffffff"], 30);
 }, 60);
 return planned;

@@ -36,7 +36,7 @@ position: relative;
 width: min(1280px, 100vw);
 min-height: 100vh;
 margin: 0 auto;
-padding: 14px 26px 10px;
+padding: 8px 26px 6px;
 display: flex;
 flex-direction: column;
 }
@@ -51,7 +51,7 @@ z-index: 3;
 display: flex;
 align-items: center;
 gap: 12px;
-padding: 8px 14px;
+padding: 6px 14px;
 border: 2px solid rgba(242,193,78,.55);
 border-radius: 18px;
 background: linear-gradient(160deg, rgba(4,32,27,.88), rgba(10,64,53,.78));
@@ -123,7 +123,7 @@ display: flex;
 align-items: center;
 justify-content: center;
 gap: 18px;
-min-height: 92px;
+min-height: 84px;
 margin-top: 2px;
 z-index: 2;
 }
@@ -148,7 +148,7 @@ display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 22px;
 flex: 1;
-min-height: 278px;
+min-height: 238px;
 margin: 2px 34px 0;
 z-index: 1;
 }
@@ -160,7 +160,7 @@ background:
 linear-gradient(180deg, rgba(255,122,89,.13), transparent 34%, transparent 66%, rgba(55,224,176,.13)),
 linear-gradient(180deg, rgba(3,26,22,.55), rgba(8,52,43,.35));
 box-shadow: inset 0 0 44px rgba(0,0,0,.42), 0 12px 26px rgba(0,0,0,.28);
-padding: 34px 12px 12px;
+padding: 28px 12px 8px;
 cursor: pointer;
 transition: border-color .18s, box-shadow .18s, transform .18s;
 }
@@ -189,7 +189,7 @@ font-family: Verdana, sans-serif; font-weight: 900; margin-top: 3px;
 .power-chip.leading { background: var(--gold); color: #3a2703; border-color: #fff0bb; box-shadow: 0 0 18px rgba(242,193,78,.75); }
 .lane-vs { color: rgba(255,246,223,.65); font-size: 12px; letter-spacing: .2em; }
 .lane-side {
-min-height: 94px;
+min-height: 88px;
 display: flex;
 justify-content: center;
 align-items: center;
@@ -286,7 +286,10 @@ padding: 2px 7px; border-radius: 999px;
 white-space: nowrap;
 }
 #player-hand-row { text-align: center; z-index: 3; padding-bottom: 4px; }
-.player-hand { gap: 14px; min-height: 134px; align-items: flex-end; }
+.player-hand { gap: 14px; min-height: 118px; align-items: flex-end; }
+.player-hand .card { width: 88px; height: 116px; }
+.stakes-strip { margin: 14px auto 0; max-width: 640px; font-family: Verdana, sans-serif; font-size: 14px; line-height: 1.45; color: rgba(255,246,223,.92); }
+.stakes-strip b { color: var(--gold-soft); }
 .player-hand .card { cursor: pointer; }
 .player-hand .card:hover { transform: translateY(-14px) rotate(-1deg); }
 .player-hand .card.selected {
