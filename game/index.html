@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Banners — a card duel of bonds and clashes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="table" aria-label="Three Banners card table">
+<header id="scorebar">
+<section class="fighter rival-panel" aria-label="Rival status">
+<div class="portrait rival-portrait" aria-hidden="true"><span class="portrait-star">✦</span></div>
+<div class="fighter-copy">
+<strong class="fighter-name">MIRA, BANNER RIVAL</strong>
+<span id="rival-life-pips" class="life-pips" aria-label="Rival life"></span>
+</div>
+<div class="life-orb rival-orb"><span id="rival-life">12</span><small>LIFE</small></div>
+</section>
+<section id="match-center" aria-live="polite">
+<div id="skirmish-label">SKIRMISH 1</div>
+<div id="turn-banner">Your move</div>
+<div id="intent-ribbon">Rival intent will appear here</div>
+</section>
+<section class="fighter player-panel" aria-label="Player status">
+<div class="life-orb player-orb"><span id="player-life">12</span><small>LIFE</small></div>
+<div class="fighter-copy player-copy">
+<strong class="fighter-name">YOU, BANNER KEEPER</strong>
+<span id="player-life-pips" class="life-pips" aria-label="Your life"></span>
+</div>
+<div class="portrait player-portrait" aria-hidden="true"><span class="portrait-sun">●</span></div>
+</section>
+</header>
+<section id="rival-hand-row" aria-label="Rival hand, face up">
+<span class="hand-label">RIVAL HAND · FACE UP</span>
+<div id="rival-hand" class="hand rival-hand"></div>
+</section>
+<section id="banner-lanes" aria-label="Three banner lanes"></section>
+<section id="player-hand-row" aria-label="Your hand">
+<div id="player-hand" class="hand player-hand"></div>
+<div id="hand-hint">Click a card, then a banner · Keys 1–5 select · ← → aim · Enter plays</div>
+<div id="suit-legend" aria-label="Suit clash legend"><span class="suit-ember">▲ EMBER</span> clashes <span class="suit-tide">● TIDE</span> &nbsp;·&nbsp; <span class="suit-grove">■ GROVE</span> clashes <span class="suit-star">★ STAR</span> &nbsp;·&nbsp; same suit together = <b>BOND ×2</b></div>
+</section>
+<div id="effect-layer" aria-hidden="true"></div>
+<div id="toast" role="status"></div>
+<section id="title-screen" class="overlay-screen">
+<div class="title-card">
+<div class="title-suits" aria-hidden="true"><span class="suit-ember">▲</span><span class="suit-tide">●</span><span class="suit-grove">■</span><span class="suit-star">★</span></div>
+<h1>THREE<br>BANNERS</h1>
+<p class="tagline">Win two banners. Break the rival line.</p>
+<div class="rules-grid">
+<article><b class="rule-bond">BOND</b><span>Pair the same suit in one banner: those cards count double.</span></article>
+<article><b class="rule-clash">CLASH</b><span>Ember▲ meets Tide●, Grove■ meets Star★: both cards shatter.</span></article>
+<article><b class="rule-intent">READ HER</b><span>Mira plays face up. Her ghost card shows exactly where she strikes next.</span></article>
+</div>
+<button id="play-button" type="button">▶ &nbsp;RAISE THE BANNERS</button>
+<p class="title-keys">Mouse or keyboard · 1–5 select · ← → aim · Enter play</p>
+</div>
+</section>
+<section id="end-screen" class="overlay-screen hidden">
+<div class="end-card">
+<div id="end-emblem" aria-hidden="true">★</div>
+<h2 id="end-title">BANNERS RAISED</h2>
+<p id="end-copy">The field is yours.</p>
+<div id="end-score">12 — 0</div>
+<button id="again-button" type="button">↻ &nbsp;PLAY AGAIN</button>
+</div>
+</section>
+</main>
+<script type="module" src="src/game-flow.js"></script>
+</body>
+</html>
